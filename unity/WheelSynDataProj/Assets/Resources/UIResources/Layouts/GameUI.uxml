@@ -1,0 +1,24 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/Resources/UIResources/Styles/MainLayout.uss?fileID=7433441132597879392&amp;guid=5bb38f6e826d56f42b5126b8aa1ddaab&amp;type=3#MainLayout"/>
+    <ui:VisualElement name="root" class="root">
+        <ui:VisualElement name="header" class="row row--header">
+            <ui:VisualElement name="logo" class="col header__logo"/>
+            <ui:VisualElement name="header-name" class="col header__name">
+                <ui:Label text="App Name" class="header__title"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="main" class="row row--main">
+            <ui:VisualElement name="game-view" class="col main__game-view"/>
+            <ui:VisualElement name="destruction-library" class="col main__sidebar">
+                <ui:Label text="Destruction Library" class="sidebar__title"/>
+                <ui:ScrollView name="destruction-scroll" class="sidebar__scroll"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="footer" class="row row--footer">
+            <ui:VisualElement name="progress-bar" class="col footer__progress"/>
+            <ui:VisualElement name="start-area" class="col footer__start">
+                <ui:Button name="start-btn" text="Start" class="footer__start-btn"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

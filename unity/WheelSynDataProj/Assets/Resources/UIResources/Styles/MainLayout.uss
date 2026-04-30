@@ -1,0 +1,76 @@
+/* ?? Root — vertical flex container, full screen ?? */
+.root {
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(18, 18, 20);
+}
+
+/* ?? Rows — horizontal flex containers ?? */
+.row {
+    flex-direction: row;
+    width: 100%;
+    overflow: hidden;
+}
+
+.row--header { flex-grow: 5;  background-color: rgb(26, 26, 30); }
+.row--main   { flex-grow: 90; }
+.row--footer { flex-grow: 5;  background-color: rgb(26, 26, 30); }
+
+/* ?? Columns — flex-grow controls ratio ?? */
+.col {
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Header: 10 / 90 */
+.header__logo  { flex-grow: 10; background-color: rgb(35, 35, 40); }
+.header__name  { flex-grow: 90; }
+
+/* Main: 80 / 20 */
+.main__game-view { 
+    flex-grow: 80; 
+    background-color: rgb(10, 10, 12);
+    -unity-background-scale-mode: scale-to-fit;
+}
+.main__sidebar   { flex-grow: 20; background-color: rgb(22, 22, 26); flex-direction: column; }
+
+/* Footer: 80 / 20 */
+.footer__progress { flex-grow: 80; background-color: rgb(35, 35, 40); }
+.footer__start    { flex-grow: 20; align-items: center; justify-content: center; }
+
+/* ?? Inner elements ?? */
+.header__title {
+    color: rgb(220, 220, 220);
+    font-size: 16px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+    padding-left: 12px;
+    height: 100%;
+}
+
+.sidebar__title {
+    color: rgb(140, 140, 155);
+    font-size: 12px;
+    -unity-font-style: bold;
+    padding: 8px 12px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgb(40, 40, 48);
+}
+
+.sidebar__scroll {
+    flex-grow: 1;
+}
+
+.footer__start-btn {
+    background-color: rgb(220, 80, 40);
+    color: white;
+    border-radius: 6px;
+    padding: 4px 16px;
+    border-width: 0;
+    -unity-font-style: bold;
+}
+
+.footer__start-btn:hover {
+    background-color: rgb(240, 100, 55);
+}

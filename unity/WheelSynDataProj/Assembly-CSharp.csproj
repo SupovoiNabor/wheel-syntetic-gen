@@ -48,9 +48,12 @@
   <ItemGroup>
     <Compile Include="Assets\Systems\Global\G.cs" />
     <Compile Include="Assets\Systems\Help\CameraFollow.cs" />
+    <Compile Include="Assets\Systems\UI\UIService.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
     <Compile Include="Assets\Systems\Simulata\WheelDecalPositioner.cs" />
     <Compile Include="Assets\Systems\Simulata\PairMovement.cs" />
+    <None Include="Assets\Resources\UIResources\Styles\MainLayout.uss" />
+    <None Include="Assets\Resources\UIResources\Layouts\GameUI.uxml" />
     <Reference Include="UnityEngine">
       <HintPath>C:\Program Files\Unity\Hub\Editor\6000.3.6f1\Editor\Data\Managed\UnityEngine\UnityEngine.dll</HintPath>
     </Reference>
